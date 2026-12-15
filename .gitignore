@@ -1,6 +1,8 @@
-# dataset folder
-data/
+# ignore large files with the data and the models 
+data
 
+# ignore local folder with old code 
+old_code/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -225,3 +227,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# vscode
+.vscode/ 
+*.keras
+*.h5
