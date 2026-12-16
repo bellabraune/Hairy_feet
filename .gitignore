@@ -4,6 +4,9 @@ data
 # ignore local folder with old code 
 old_code/
 
+# output of the test runs 
+outputs/experiments/quick_test
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
