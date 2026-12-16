@@ -25,7 +25,7 @@ from experiments.model import build_classifier, fine_tune
 from src.radimagenet import get_radimagenet_weights
 
 # True: 2 batches and 1 epoch per experiment, to check everything runs (~5 min)
-QUICK = True 
+QUICK = False
 
 ROOT = Path(__file__).resolve().parents[1]
 MODELS = ROOT / "models"
